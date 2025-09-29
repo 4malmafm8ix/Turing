@@ -1,2 +1,2 @@
 # Turing
-Turing Machine interpreter written in Python.
+Turing Machine interpreter written in 🐍 Python.
